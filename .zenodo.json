@@ -1,0 +1,11 @@
+{
+  "title": "Replication data for Hawkes Kernel Estimation from Overlapping Window Counts",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Le, Nam Anh",
+      "affiliation": "National Economics University"
+    }
+  ],
+  "description": "Simulation losses, fitted convergence rates, decoder checks, and experiment configurations for Hawkes Kernel Estimation from Overlapping Window Counts. The archive also includes derived summaries from a replay of public photon time tags. The source of the original photon data is documented in the README."
+}
