@@ -1,0 +1,36 @@
+{
+  "budgets": [
+    4096,
+    8192,
+    16384,
+    32768,
+    65536,
+    131072,
+    262144,
+    524288,
+    1048576
+  ],
+  "repetitions": 64,
+  "seed": 20261214925,
+  "alpha": 1,
+  "immigration_rates": [
+    0.55,
+    0.4
+  ],
+  "kernel_mass": 1.8,
+  "delay": "Beta(2,2) on [0,1]",
+  "start_span_multiplier": 5,
+  "width": 1,
+  "multipliers": [
+    1.25,
+    1.0,
+    1.0
+  ],
+  "target_powers": [
+    0.14285714285714285,
+    0.2,
+    0.25
+  ],
+  "numpy": "2.3.5",
+  "bootstrap_paths": 10000
+}

@@ -1,0 +1,30 @@
+{
+  "path_seed": 20261214623,
+  "bootstrap_seed": 20261214622,
+  "bootstrap_reps": 5000,
+  "models": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "budgets": [
+    8192,
+    32768,
+    131072
+  ],
+  "reps": 24,
+  "arms": [
+    "dither",
+    "overlap",
+    "slide_q8",
+    "slide_q8_shared_lags"
+  ],
+  "q": 8,
+  "roughness": 0.35,
+  "ridge_scale": 500.0,
+  "kernel_cutoff": 2.0,
+  "covariance_cutoff": 6.0,
+  "covariance_grid": 0.125
+}

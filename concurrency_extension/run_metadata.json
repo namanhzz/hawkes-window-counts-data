@@ -1,0 +1,40 @@
+{
+  "evaluation_seed": 20261214081,
+  "layout_seed": 20261214082,
+  "bootstrap_seed": 20261214083,
+  "bootstrap_draws": 10000,
+  "budgets": [
+    8192,
+    32768,
+    131072
+  ],
+  "replicates": 24,
+  "tuning": [
+    0.35,
+    500.0,
+    2.0
+  ],
+  "models": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "common_clock": 0.0625,
+  "shifts": [
+    0.0625,
+    0.125
+  ],
+  "gaps": [
+    0.0,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "source_config_sha256": "318dff32020720147ec65ffa48f220bfb0d1bd5b4627673245e4d1c9b3ae6971",
+  "numpy": "2.3.5",
+  "pooled_bootstrap_seed": 20261214084
+}
